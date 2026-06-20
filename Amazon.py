@@ -120,7 +120,7 @@ def checkout(cart, customer_name):
 
     subtotal = sum(item["price"] * item["qty"] for item in cart)
 
-    # Shipping selection
+    # Shipping selection/tax calculation
     print()
     print_divider()
     print("  SELECT SHIPPING METHOD")
