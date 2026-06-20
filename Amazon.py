@@ -58,7 +58,7 @@ TAX_RATE = 0.08  # 8% SST
 
 
 # ─────────────────────────────────────────
-#  HELPER FUNCTIONS
+#  HELPER FUNCTIONS/keyword matching
 # ─────────────────────────────────────────
 
 def print_divider():
