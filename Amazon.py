@@ -164,7 +164,7 @@ def checkout(cart, customer_name):
     print("  Your order has been placed successfully.")
     print_divider()
 
-
+#Main code & testing 
 
 
 def main():
