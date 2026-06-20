@@ -46,7 +46,7 @@ products = [
 ]
 
 # ─────────────────────────────────────────
-#  SHIPPING OPTIONS
+#  SHIPPING OPTIONS/shipping tax rate
 # ─────────────────────────────────────────
 shipping_options = {
     "1": {"name": "Standard Delivery (5-7 days)", "cost": 0},
