@@ -263,7 +263,8 @@ def main():
         
         elif menu_choice == "3":
             checkout(cart, customer_name)
-            break
+            cart.clear()
+            print("\nWould you like to shop again?")
 
         
         elif menu_choice == "4":
